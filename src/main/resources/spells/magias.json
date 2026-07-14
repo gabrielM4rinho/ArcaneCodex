@@ -2,19 +2,200 @@
   "versao": "1.0",
   "magias": [
     {
-      "nome": "Curar Ferimentos",
+      "nome": "Abençoar Alimentos",
       "circulo": 1,
-      "escola": "EVOCACAO",
+      "escola": "TRANSMUTACAO",
+      "execucao": "ACAO_PADRAO",
+      "alcance": "CURTO",
+      "alvo": "Alimento para 1 criatura",
+      "duracao": "CENA",
+      "duracaoDescricao": "",
+      "resistencia": "NENHUMA",
+      "descricao": "Você purifica e abençoa uma porção de comida ou dose de bebida. Isso torna um alimento sujo, estragado ou envenenado próprio para consumo. Além disso, se for consumido até o final da duração, o alimento oferece 5 PV temporários ou 1 PM temporário...",
+      "aprimoramentos": "+1 PM: aumenta o número de alvos em +1.\n+1 PM: muda a duração para permanente, o alvo para 1 frasco com água e adiciona componente material (pó de prata no valor de T$ 5). Em vez do normal, cria um frasco de água benta.",
+      "tags": [
+        "UTILIDADE",
+        "CRIACAO",
+        "BUFF",
+        "EXPLORACAO"
+      ]
+    },
+    {
+      "nome": "Acalmar Animal",
+      "circulo": 1,
+      "escola": "ENCANTAMENTO",
+      "execucao": "ACAO_PADRAO",
+      "alcance": "CURTO",
+      "alvo": "1 animal",
+      "duracao": "CENA",
+      "duracaoDescricao": "",
+      "resistencia": "VONTADE",
+      "descricao": "O animal fica prestativo em relação a você. Ele não fica sob seu controle, mas percebe suas palavras e ações da maneira mais favorável possível. Você recebe +10 nos testes de Adestramento e Diplomacia que fizer contra o animal...",
+      "aprimoramentos": "+1 PM: muda o alcance para médio.\n+1 PM: muda o alvo para 1 monstro ou espírito com Inteligência 1 ou 2.\n+2 PM: aumenta o número de alvos em +1.\n+5 PM: muda o alvo para 1 monstro ou espírito. Requer 3º círculo.",
+      "tags": [
+        "CONTROLE",
+        "CHARME",
+        "MENTE",
+        "ANIMAIS",
+        "ALVO_UNICO",
+        "SOCIAL"
+      ]
+    },
+    {
+      "nome": "Açoite Flamejante",
+      "circulo": 1,
+      "escola": "ENCANTAMENTO",
+      "execucao": "ACAO_PADRAO",
+      "alcance": "PESSOAL",
+      "alvo": "Você",
+      "duracao": "SUSTENTADA",
+      "duracaoDescricao": "",
+      "resistencia": "REFLEXOS",
+      "descricao": "Uma língua de fogo puro, semelhante a um chicote, surge em sua mão. Você pode usar uma ação padrão para açoitar uma criatura em alcance curto. Quando faz isso, você pode escolher causar 2d6 pontos de dano de fogo ou, se o alvo for Médio ou menor, agarrá-lo...",
+      "aprimoramentos": "+1 PM: muda o alcance para médio.\n+1 PM: muda o alvo para 1 monstro ou espírito com Inteligência 1 ou 2.\n+2 PM: aumenta o número de alvos em +1.\n+5 PM: muda o alvo para 1 monstro ou espírito. Requer 3º círculo.",
+      "tags": [
+        "DANO",
+        "CONTROLE",
+        "FOGO",
+        "PARALISIA",
+        "ALVO_UNICO"
+      ]
+    },
+    {
+      "nome": "Adaga Mental",
+      "circulo": 1,
+      "escola": "ENCANTAMENTO",
+      "execucao": "ACAO_PADRAO",
+      "alcance": "CURTO",
+      "alvo": "1 criatura",
+      "duracao": "INSTANTANEA",
+      "duracaoDescricao": "",
+      "resistencia": "VONTADE",
+      "descricao": "Você manifesta e dispara uma adaga imaterial contra a mente do alvo, que sofre 2d6 pontos de dano psíquico e fica atordoado por uma rodada. Se passar no teste de resistência, sofre apenas metade do dano e evita a condição...",
+      "aprimoramentos": "+1 PM: você lança a magia sem gesticular ou pronunciar palavras e a adaga se torna invisível...\n+2 PM: muda a duração para um dia. Além do normal, você 'finca' a adaga...\n+2 PM: aumenta o dano em +1d6.",
+      "tags": [
+        "DANO",
+        "CONTROLE",
+        "ESSENCIA",
+        "MENTE",
+        "ATORDOAMENTO",
+        "ALVO_UNICO"
+      ]
+    },
+    {
+      "nome": "Alarme",
+      "circulo": 1,
+      "escola": "ABJURACAO",
+      "execucao": "ACAO_PADRAO",
+      "alcance": "CURTO",
+      "alvo": "Esfera de 9m de raio",
+      "duracao": "ESPECIAL",
+      "duracaoDescricao": "1 dia",
+      "resistencia": "NENHUMA",
+      "descricao": "Você cria uma barreira protetora invisível que detecta qualquer criatura que tocar ou entrar na área protegida. Ao lançar a magia, você pode escolher quais criaturas podem entrar na área sem ativar seus efeitos...",
+      "aprimoramentos": "+2 PM: muda o alcance para pessoal. A área é emanada a partir de você.\n+5 PM: além do normal, você também percebe qualquer efeito de adivinhação...\n+5 PM: muda a duração para 1 dia ou até ser descarregada. Quando um intruso entra na área...",
+      "tags": [
+        "UTILIDADE",
+        "PROTECAO",
+        "DETECCAO",
+        "AREA",
+        "EXPLORACAO"
+      ]
+    },
+    {
+      "nome": "Amedrontar",
+      "circulo": 1,
+      "escola": "NECROMANCIA",
+      "execucao": "ACAO_PADRAO",
+      "alcance": "CURTO",
+      "alvo": "1 animal ou humanoide",
+      "duracao": "CENA",
+      "duracaoDescricao": "",
+      "resistencia": "VONTADE",
+      "descricao": "O alvo é envolvido por energias sombrias e assustadoras. Se falhar na resistência, fica apavorado por uma rodada, depois abalado. Se passar, fica abalado por 1d4 rodadas.",
+      "aprimoramentos": "+2 PM: alvos que falhem na resistência ficam apavorados por 1d4+1 rodadas...\n+2 PM: muda o alvo para 1 criatura.\n+5 PM: afeta todos os alvos válidos a sua escolha dentro do alcance.",
+      "tags": [
+        "DEBUFF",
+        "CONTROLE",
+        "MENTE",
+        "MEDO",
+        "TREVAS",
+        "ALVO_UNICO"
+      ]
+    },
+    {
+      "nome": "Área Escorregadia",
+      "circulo": 1,
+      "escola": "CONJURACAO",
+      "execucao": "ACAO_PADRAO",
+      "alcance": "CURTO",
+      "alvo": "Quadrado de 3m ou 1 objeto",
+      "duracao": "CENA",
+      "duracaoDescricao": "",
+      "resistencia": "REFLEXOS",
+      "descricao": "Esta magia recobre uma superfície com uma substância gordurosa e escorregadia. Criaturas na área devem passar na resistência para não cair. Nas rodadas seguintes, criaturas que tentem movimentar-se pela área devem fazer testes de Acrobacia...",
+      "aprimoramentos": "+1 PM: aumenta a área em +1 quadrado de 1,5m.\n+2 PM: muda a CD dos testes de Acrobacia para 15.\n+5 PM: muda a CD dos testes de Acrobacia para 20.",
+      "tags": [
+        "CONTROLE",
+        "DEBUFF",
+        "AREA",
+        "OBJETO"
+      ]
+    },
+    {
+      "nome": "Arma Espiritual",
+      "circulo": 1,
+      "escola": "CONJURACAO",
+      "execucao": "ACAO_PADRAO",
+      "alcance": "PESSOAL",
+      "alvo": "Você",
+      "duracao": "CENA",
+      "duracaoDescricao": "",
+      "resistencia": "NENHUMA",
+      "descricao": "Você invoca a arma preferida de sua divindade, que surge flutuando a seu lado...",
+      "aprimoramentos": "+1 PM: além do normal, a arma também protege você.\n+2 PM: aumenta o bônus na Defesa.\n+2 PM: muda a duração para sustentada.\n+2 PM: muda o tipo do dano para essência.\n+5 PM: invoca duas armas.",
+      "tags": [
+        "DANO",
+        "INVOCACAO",
+        "PROTECAO"
+      ]
+    },
+    {
+      "nome": "Arma Mágica",
+      "circulo": 1,
+      "escola": "TRANSMUTACAO",
       "execucao": "ACAO_PADRAO",
       "alcance": "TOQUE",
-      "alvo": "Uma criatura",
-      "duracao": "INSTANTANEA",
+      "alvo": "1 arma",
+      "duracao": "CENA",
+      "duracaoDescricao": "",
       "resistencia": "NENHUMA",
-      "descricao": "...",
-      "aprimoramentos": "...",
+      "descricao": "A arma é considerada mágica e fornece bônus em ataques e dano...",
+      "aprimoramentos": "+2 PM: aumenta o bônus.\n+2 PM: adiciona dano elemental.\n+3 PM: aumenta o dano elemental.",
       "tags": [
-        "CURA",
-        "SUPORTE"
+        "SUPORTE",
+        "BUFF",
+        "ARMA_MAGICA",
+        "OBJETO",
+        "ALVO_UNICO"
+      ]
+    },
+    {
+      "nome": "Armadura Arcana",
+      "circulo": 1,
+      "escola": "ABJURACAO",
+      "execucao": "ACAO_PADRAO",
+      "alcance": "PESSOAL",
+      "alvo": "Você",
+      "duracao": "CENA",
+      "duracaoDescricao": "",
+      "resistencia": "NENHUMA",
+      "descricao": "Esta magia cria uma película protetora invisível, fornecendo +5 na Defesa.",
+      "aprimoramentos": "+1 PM: muda a execução para reação.\n+2 PM: aumenta o bônus na Defesa.\n+2 PM: muda a duração para 1 dia.",
+      "tags": [
+        "PROTECAO",
+        "SUPORTE",
+        "BUFF"
       ]
     }
   ]
